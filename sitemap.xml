@@ -65,4 +65,5 @@
   <url><loc>https://cozyatnight.vercel.app/about.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://cozyatnight.vercel.app/privacy.html</loc><changefreq>yearly</changefreq><priority>0.4</priority></url>
   <url><loc>https://cozyatnight.vercel.app/disclosure.html</loc><changefreq>yearly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://cozyatnight.vercel.app/cookies.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
 </urlset>
