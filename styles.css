@@ -80,3 +80,14 @@ footer.site a{color:#f0dfae}
   h2{font-size:1.6rem}
   .card .ph{height:170px}
 }
+
+/* Amazon Associates product boxes — Style 2 Clean Minimal (owner approved 2026-12-22) */
+.amz-disc{font-size:.9rem;color:#475569;background:#f8fafc;border:1px solid #e2e8f0;border-radius:10px;padding:10px 14px;margin:0 0 20px}
+.amz-wrap{display:grid;gap:14px;margin:22px 0}
+.amz-box{display:flex;align-items:center;justify-content:space-between;gap:18px;background:#fff;color:#1e293b;border:1px solid #e2e8f0;border-radius:16px;padding:18px 20px;box-shadow:0 2px 10px rgba(15,23,42,.06)}
+.amz-box-text h3{margin:0 0 6px;color:#1e293b;font-size:1.15rem}
+.amz-box-text p{margin:0 0 6px;color:#64748b;font-size:.95rem}
+.amz-paid{font-size:.82rem;color:#94a3b8}
+.amz-btn{flex:0 0 auto;background:#2563eb;color:#fff!important;text-decoration:none;font-weight:700;padding:13px 20px;border-radius:12px;font-size:.98rem;text-align:center}
+.amz-btn:hover{background:#1d4ed8}
+@media(max-width:640px){.amz-box{flex-direction:column;align-items:stretch}.amz-btn{width:100%}}
